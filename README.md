@@ -1,4 +1,4 @@
-# Homedale Chiropractic Website
+# Homedale Chiropractic
 
 A plain HTML, CSS, and JavaScript website for Dr J Edward Perkins. No framework, package installation, CMS, or production build step is required.
 
