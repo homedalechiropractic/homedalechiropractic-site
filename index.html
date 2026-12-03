@@ -117,13 +117,24 @@
           href="about/index.html"
           aria-label="Meet Dr J Edward Perkins"
         >
-          <img
-            src="assets/photos/dr-ed-blue-blazer.png"
-            alt="Dr J Edward Perkins smiling"
-            width="1117"
-            height="1253"
-            fetchpriority="high"
-          />
+          <picture>
+            <source
+              type="image/webp"
+              srcset="
+                assets/photos/dr-ed-blue-blazer-400.webp   400w,
+                assets/photos/dr-ed-blue-blazer-760.webp   760w,
+                assets/photos/dr-ed-blue-blazer-1117.webp 1117w
+              "
+              sizes="(max-width: 560px) calc(100vw - 40px), (max-width: 720px) 520px, (max-width: 800px) calc((100vw - 70px) / 2.2), (max-width: 1100px) calc((100vw - 114px) / 2.15), (max-width: 1296px) calc((100vw - 144px) / 2.15), 536px"
+            />
+            <img
+              src="assets/photos/dr-ed-blue-blazer.png"
+              alt="Dr J Edward Perkins smiling"
+              width="1117"
+              height="1253"
+              fetchpriority="high"
+            />
+          </picture>
           <span class="portrait-label">
             <span class="portrait-label-name">Dr. J. Edward Perkins <span class="portrait-label-arrow" aria-hidden="true">↗</span></span>
             <span class="portrait-label-credentials">
